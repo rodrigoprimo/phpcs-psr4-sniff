@@ -2,7 +2,7 @@
 
 A custom [PHP Code Sniffer] sniff to help to find classes that is not compliant with [PSR-4 Autoloader].
 
-[PHP Code Sniffer]: https://github.com/squizlabs/PHP_CodeSniffer
+[PHP Code Sniffer]: https://github.com/PHPCSStandards/PHP_CodeSniffer
 [PSR-4 Autoloader]: https://www.php-fig.org/psr/psr-4/
 
 ## Demo
